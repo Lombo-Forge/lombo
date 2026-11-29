@@ -18,6 +18,7 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 
 - [The tools](#the-tools)
 - [Install the plugin from the manifest](#install-the-plugin-from-the-manifest)
+- [How the apps work together](#how-the-apps-work-together)
 - [Brand assets](#brand-assets)
 - [Make your own](#make-your-own)
 - [Website](#website)
@@ -40,7 +41,7 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 | **LomboVault** | Age-encrypted config backups and a restore drill that proves they restore. | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) |
 | **Template** | Starting point for your own small Jellyfin companion app. | [lombo-jellyfin-template](https://github.com/Lombo-Forge/lombo-jellyfin-template) |
 
-The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin). Each README says how far the tool has been tested.
+The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin; LomboVault still writes backups in dry run). Each README says how far the tool has been tested.
 
 ## Install the plugin from the manifest
 
