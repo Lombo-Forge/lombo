@@ -32,9 +32,15 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 | **LomboShelf** | A streaming-style home screen and theme for Jellyfin's web client, as a plugin. | [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) |
 | **LomboNudge** | Finds requests that were approved but never arrived, and says why. | [lombo-nudge](https://github.com/Lombo-Forge/lombo-nudge) |
 | **LomboNap** | Asks "Still watching?" and stops playback nobody is watching; reports what woke your sleeping disks. | [lombo-nap](https://github.com/Lombo-Forge/lombo-nap) |
+| **LomboGate** | Approves small Seerr requests by itself and holds big TV requests for the admin. | [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) |
+| **LomboSaga** | Keeps Kavita collections for book series filled from rules you write. | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) |
+| **LomboHangup** | Frees Live TV streams that Jellyfin keeps open after the viewer has gone. | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) |
+| **LomboFarewell** | Mirrors titles scheduled for deletion into a "Leaving soon" collection and postpones them on request. | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) |
+| **LomboVisa** | Blocks new Jellyfin sign-ins from abroad, with travel windows; fails open. | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) |
+| **LomboVault** | Age-encrypted config backups and a restore drill that proves they restore. | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) |
 | **Template** | Starting point for your own small Jellyfin companion app. | [lombo-jellyfin-template](https://github.com/Lombo-Forge/lombo-jellyfin-template) |
 
-Every tool is dry-run by default and says plainly in its README what has and has not been verified against real systems.
+The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin). Each README says how far the tool has been tested.
 
 ## Install the plugin from the manifest
 
