@@ -31,14 +31,14 @@
 
   <section aria-labelledby="tools">
     <h2 id="tools">The tools</h2>
-    <p class="note">Every tool says plainly in its README what has and has not been checked on real systems. The badges repeat that.</p>
+    <p class="note">These are early releases. Each README says how far the tool has been tested; the badges are a short form of that.</p>
     <ul class="cards">
       <li class="card">
         <img src="assets/apps/tier.svg" width="64" height="64" alt="">
         <div>
           <h3><a href="https://github.com/Lombo-Forge/lombo-tier">LomboTier</a></h3>
           <p>Moves movies and seasons between SSD and HDD based on what people watch (mergerfs).</p>
-          <p class="badge">1.0.0, dry-run by default</p>
+          <p class="badge">0.4.2, tested end to end; in use on one server</p>
         </div>
       </li>
       <li class="card">
@@ -46,15 +46,7 @@
         <div>
           <h3><a href="https://github.com/Lombo-Forge/lombo-shrink">LomboShrink</a></h3>
           <p>Uses the discrete graphics card in your main PC to re-encode a library to H.265, then swaps in the smaller files safely.</p>
-          <p class="badge warn">0.1.0, graphics-card encoders not yet run on real hardware</p>
-        </div>
-      </li>
-      <li class="card">
-        <img src="assets/apps/shelf.svg" width="64" height="64" alt="">
-        <div>
-          <h3><a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf">LomboShelf</a></h3>
-          <p>A streaming-style home screen and theme for Jellyfin's web client, as a plugin.</p>
-          <p class="badge warn">Skeleton, never loaded in a real Jellyfin, no release yet</p>
+          <p class="badge">0.2.3, tested end to end; only its swaps are in use on a server</p>
         </div>
       </li>
       <li class="card">
@@ -62,7 +54,31 @@
         <div>
           <h3><a href="https://github.com/Lombo-Forge/lombo-nudge">LomboNudge</a></h3>
           <p>Finds requests that were approved but never arrived, and says why.</p>
-          <p class="badge warn">0.1.0, never run against real Seerr, Sonarr or Radarr</p>
+          <p class="badge">0.5.0, tested end to end; in use on one server</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/gate.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-gate">LomboGate</a></h3>
+          <p>Approves small Seerr requests by itself and holds big TV requests for the admin.</p>
+          <p class="badge warn">0.1.1, run against a real Seerr in dry run only</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/saga.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-saga">LomboSaga</a></h3>
+          <p>Keeps Kavita collections for book series filled from rules you write.</p>
+          <p class="badge warn">0.1.2, tested end to end; not in daily use on a server</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/hangup.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-hangup">LomboHangup</a></h3>
+          <p>Frees Live TV streams that Jellyfin keeps open after the viewer has gone.</p>
+          <p class="badge warn">0.1.0, checked with a fake channel, not with real TV apps</p>
         </div>
       </li>
       <li class="card">
@@ -70,7 +86,39 @@
         <div>
           <h3><a href="https://github.com/Lombo-Forge/lombo-nap">LomboNap</a></h3>
           <p>Asks "Still watching?" and stops playback nobody is watching; reports what woke your sleeping disks.</p>
-          <p class="badge warn">0.1.0, never run with real clients or real disks</p>
+          <p class="badge warn">0.3.1, live on one server; a prompt and stop not yet confirmed on a screen</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/shelf.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf">LomboShelf</a></h3>
+          <p>A streaming-style home screen and theme for Jellyfin's web client, as a plugin.</p>
+          <p class="badge warn">0.2.0, tested in a throwaway Jellyfin; not in use on a server</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/farewell.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-farewell">LomboFarewell</a></h3>
+          <p>Mirrors titles scheduled for deletion into a "Leaving soon" collection and postpones them on request.</p>
+          <p class="badge warn">0.3.1, not yet tested end to end</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/visa.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-visa">LomboVisa</a></h3>
+          <p>Blocks new Jellyfin sign-ins from abroad, with travel windows; fails open.</p>
+          <p class="badge">0.6.1, tested end to end; in use on one server; no independent security review</p>
+        </div>
+      </li>
+      <li class="card">
+        <img src="assets/apps/vault.svg" width="64" height="64" alt="">
+        <div>
+          <h3><a href="https://github.com/Lombo-Forge/lombo-vault">LomboVault</a></h3>
+          <p>Age-encrypted config backups and a restore drill that proves they restore.</p>
+          <p class="badge warn">0.3.1, not yet tested end to end</p>
         </div>
       </li>
     </ul>
@@ -78,8 +126,7 @@
 
   <section aria-labelledby="plugin">
     <h2 id="plugin">Add the plugin repository to Jellyfin</h2>
-    <p>LomboShelf is the one tool installed through Jellyfin itself. It has no released version yet, so the list is empty for now.
-       When there is one:</p>
+    <p>LomboShelf is the one tool installed through Jellyfin itself. To install it:</p>
     <ol>
       <li>In the Jellyfin dashboard open <strong>Plugins</strong>, then <strong>Repositories</strong>, then <strong>Add</strong>.</li>
       <li>Paste this address:
@@ -88,7 +135,6 @@
       </li>
       <li>Install LomboShelf from the catalogue. It also needs the File Transformation plugin; see its README.</li>
     </ol>
-    <p class="note">The address above is a placeholder until the project's domain is set.</p>
   </section>
 
   <section aria-labelledby="agents">
