@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.2.2.0",
+        "changelog": "Documentation only: clearer notes on what has been tested. The plugin does the same as 0.2.1.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf/releases/download/v0.2.2/lomboshelf_0.2.2.0.zip",
+        "checksum": "dfe8cd531ef7ac01aced22ab016af7ce",
+        "timestamp": "2026-12-01T00:05:07Z"
+      },
+      {
         "version": "0.2.1.0",
         "changelog": "Settings page: the two multi-line boxes sit under their labels, at full width. Nothing else changed.",
         "targetAbi": "12.4.0.0",
