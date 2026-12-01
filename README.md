@@ -26,6 +26,8 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 
 ## The tools
 
+How far each one has been tested is in the table on the [organisation page](https://github.com/Lombo-Forge).
+
 | Tool | What it does | Repository |
 |---|---|---|
 | **LomboTier** | Moves movies and seasons between SSD and HDD based on what people actually watch (mergerfs). | [lombo-tier](https://github.com/Lombo-Forge/lombo-tier) |
