@@ -41,6 +41,11 @@ How far each one has been tested is in the table on the [organisation page](http
 | **LomboFarewell** | Mirrors titles scheduled for deletion into a "Leaving soon" collection and postpones them on request. | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) |
 | **LomboVisa** | Blocks new Jellyfin sign-ins from abroad, with travel windows; fails open. | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) |
 | **LomboVault** | Age-encrypted config backups and a restore drill that proves they restore. | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) |
+| **LomboWrapped** | A monthly and yearly viewing summary, posted to Discord or any webhook. Reads Jellyfin's Playback Reporting plugin. | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) |
+| **LomboGenres** | Keeps one Jellyfin collection per genre, so TV apps can browse by genre. | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) |
+| **LomboAudit** | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) |
+| **LomboIdle** | Finds Jellyfin accounts nobody has used for months, warns, and can disable them. | [lombo-idle](https://github.com/Lombo-Forge/lombo-idle) |
+| **LomboSubs** | Finds titles Bazarr has had no subtitles for in a while and asks Bazarr to search again. | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) |
 | **Template** | Starting point for your own small Jellyfin companion app. | [lombo-jellyfin-template](https://github.com/Lombo-Forge/lombo-jellyfin-template) |
 
 The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin; LomboVault still writes backups in dry run). Each README says how far the tool has been tested.
