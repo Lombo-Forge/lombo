@@ -20,6 +20,7 @@ tool's repository: what you ran, what you expected, what happened.
 - [LomboAudit](#lomboaudit)
 - [LomboIdle](#lomboidle)
 - [LomboSubs](#lombosubs)
+- [LomboInvite](#lomboinvite)
 
 ## LomboShrink
 
@@ -151,3 +152,18 @@ Needs: Bazarr with Sonarr, Radarr and at least one subtitle provider; its API ke
 1. `lombo-subs doctor`, then `lombo-subs plan`. Pass: the titles match Bazarr's Wanted page.
 2. Set `DRY_RUN=false` and wait out `MIN_DAYS`. Pass: Bazarr's System > Tasks show the searches, and some subtitles arrive.
 3. Run again at once. Pass: no title is searched twice inside the cooldown.
+
+## LomboInvite
+
+Needs: a Jellyfin you can add test accounts to, its API key, and a way to open the page from a phone.
+
+1. Make a template account (Dashboard > Users): disabled, one library, downloads off. Set `TEMPLATE_USER` to it.
+   `lombo-invite doctor`. Pass: every line `[ ok ]`, the template user found and not an admin.
+2. `lombo-invite create --uses 2`, open the link on a phone, pick a name, a PIN and a picture. Pass: you can sign in to
+   Jellyfin with that name and PIN, the picture shows, and the account sees only the template's library.
+3. Dashboard > Users > the new account. Pass: not an admin, lockout after 3 wrong tries.
+4. Use the same link for a second and a third account. Pass: the second works, the third is told the link is not valid.
+5. Behind your reverse proxy with `TRUST_PROXY=true`: send 11 wrong codes. Pass: the 11th is refused for an hour from that
+   address only (check from another network that the page still opens).
+6. Optional: set `ACCENT_COLOR`, `LOGO_FILE` and `WELCOME_TEXT`, restart. Pass: the page shows them and the browser
+   console has no errors.

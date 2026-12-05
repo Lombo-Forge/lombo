@@ -46,6 +46,7 @@ How far each one has been tested is in the table on the [organisation page](http
 | **LomboAudit** | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) |
 | **LomboIdle** | Finds Jellyfin accounts nobody has used for months, warns, and can disable them. | [lombo-idle](https://github.com/Lombo-Forge/lombo-idle) |
 | **LomboSubs** | Finds titles Bazarr has had no subtitles for in a while and asks Bazarr to search again. | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) |
+| **LomboInvite** | Invite links where a new user picks a name, a PIN and a profile picture; codes can be imported, links reused and the page themed. | [lombo-invite](https://github.com/Lombo-Forge/lombo-invite) |
 | **Template** | Starting point for your own small Jellyfin companion app. | [lombo-jellyfin-template](https://github.com/Lombo-Forge/lombo-jellyfin-template) |
 
 The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin; LomboVault still writes backups in dry run). Each README says how far the tool has been tested.
