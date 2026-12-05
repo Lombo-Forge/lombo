@@ -1,0 +1,56 @@
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! A few short answers help decide what gets built first.
+        Check the [tools that exist](https://github.com/Lombo-Forge) and the open ideas first: upvoting an existing one counts too.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of idea is this?
+      options:
+        - A new app
+        - A feature for an existing app
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app? (for a feature)
+      placeholder: e.g. LomboNap
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What annoys you, or what do you do by hand today? Describe the problem, not only the solution.
+      placeholder: Every week I check by hand which requests never arrived...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What it would do
+      description: What should happen, and what should it never do (delete, change, or send without asking)?
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: What it would talk to
+      description: The services involved.
+      placeholder: e.g. Jellyfin 12.4, Sonarr, Bazarr, Discord
+  - type: textarea
+    id: today
+    attributes:
+      label: How you handle it today (optional)
+      description: A script, another tool, or nothing. Links welcome.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you help?
+      multiple: true
+      options:
+        - I can test it on my server
+        - I'd like to build it with the template
+        - Just the idea for now
