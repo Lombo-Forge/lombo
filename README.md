@@ -31,22 +31,22 @@ Each README has a quick start and its known limits; the [organization page](http
 | Tool | What it does | Repository |
 |---|---|---|
 | **LomboTier** | Moves movies and seasons between SSD and HDD based on what people actually watch (mergerfs). | [lombo-tier](https://github.com/Lombo-Forge/lombo-tier) |
-| **LomboShrink** | Uses the discrete graphics card in your main PC to re-encode a library to H.265, then swaps the smaller files in safely. | [lombo-shrink](https://github.com/Lombo-Forge/lombo-shrink) |
-| **LomboShelf** | A streaming-style home screen and theme for Jellyfin's web client, as a plugin. | [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) |
-| **LomboNudge** | Finds requests that were approved but never arrived, and says why. | [lombo-nudge](https://github.com/Lombo-Forge/lombo-nudge) |
-| **LomboNap** | Asks "Still watching?" and stops playback nobody is watching; reports what woke your sleeping disks. | [lombo-nap](https://github.com/Lombo-Forge/lombo-nap) |
-| **LomboGate** | Approves small Seerr requests by itself and holds big TV requests for the admin. | [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) |
-| **LomboSaga** | Keeps Kavita collections for book series filled from rules you write. | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) |
-| **LomboHangup** | Frees Live TV streams that Jellyfin keeps open after the viewer has gone. | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) |
-| **LomboFarewell** | Mirrors titles scheduled for deletion into a "Leaving soon" collection and postpones them on request. | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) |
-| **LomboVisa** | Blocks new Jellyfin sign-ins from abroad, with travel windows; fails open. | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) |
-| **LomboVault** | Age-encrypted config backups and a restore drill that proves they restore. | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) |
-| **LomboWrapped** | A monthly and yearly viewing summary, posted to Discord or any webhook. Reads Jellyfin's Playback Reporting plugin. | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) |
-| **LomboGenres** | Keeps one Jellyfin collection per genre, so TV apps can browse by genre. | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) |
-| **LomboAudit** | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) |
+| **LomboShrink** | Re-encodes a library to H.265 on your main PC's graphics card, then swaps the smaller files in safely. | [lombo-shrink](https://github.com/Lombo-Forge/lombo-shrink) |
+| **LomboShelf** | A streaming-style home screen, collection rows and theme for Jellyfin's web client, as a plugin. | [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) |
+| **LomboNudge** | Finds approved Seerr requests that never arrived, says why, and retries them. | [lombo-nudge](https://github.com/Lombo-Forge/lombo-nudge) |
+| **LomboNap** | Asks "Still watching?", stops playback nobody is watching, and reports what woke your sleeping disks. | [lombo-nap](https://github.com/Lombo-Forge/lombo-nap) |
+| **LomboGate** | Approves small Seerr requests by itself, holds big TV requests for you, and pauses when space runs low. | [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) |
+| **LomboSaga** | Keeps Kavita collections for book series filled, from rules you write. | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) |
+| **LomboHangup** | Frees Live TV tuner slots that Jellyfin keeps open after the viewer has gone. | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) |
+| **LomboFarewell** | A "Leaving soon" row in Jellyfin for titles about to be deleted, and a way to keep one longer. | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) |
+| **LomboVisa** | Blocks new Jellyfin sign-ins from abroad, with travel windows for the trips you know about. | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) |
+| **LomboVault** | Encrypted config backups, with a restore drill that proves they restore. | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) |
+| **LomboWrapped** | A monthly and yearly viewing summary for Jellyfin, posted to Discord or any webhook. | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) |
+| **LomboGenres** | Keeps one Jellyfin collection per genre, so every TV app can browse by genre. | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) |
+| **LomboAudit** | A weekly read-only report: missing episodes, duplicates, no English audio, low bitrate, transcodes. | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) |
 | **LomboIdle** | Finds Jellyfin accounts nobody has used for months, warns, and can disable them. | [lombo-idle](https://github.com/Lombo-Forge/lombo-idle) |
-| **LomboSubs** | Finds titles Bazarr has had no subtitles for in a while and asks Bazarr to search again. | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) |
-| **LomboInvite** | Invite links where a new user picks a name, a PIN and a profile picture; codes can be imported, links reused and the page themed. | [lombo-invite](https://github.com/Lombo-Forge/lombo-invite) |
+| **LomboSubs** | Finds titles Bazarr has had no subtitles for in over a week, and asks it to search again. | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) |
+| **LomboInvite** | Invite links for Jellyfin: a friend picks a name, a PIN and a profile picture. | [lombo-invite](https://github.com/Lombo-Forge/lombo-invite) |
 | **Template** | Starting point for your own small Jellyfin companion app. | [lombo-jellyfin-template](https://github.com/Lombo-Forge/lombo-jellyfin-template) |
 
 The container and Python tools are dry-run by default (LomboShelf is a Jellyfin plugin; LomboVault still writes backups in dry run). Each README says how far the tool has been tested.
