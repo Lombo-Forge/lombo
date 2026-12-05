@@ -60,6 +60,11 @@ LomboShelf is the one tool installed through Jellyfin itself: Jellyfin dashboard
 
 A few apps hand work to each other through small JSON files and one HTTP call: [docs/contracts.md](docs/contracts.md).
 
+Each app's README starts with a quick start. To go further (cards and buttons in your own dashboard, apps handing work
+to each other, your server's name on the posts), follow [docs/integrate.md](docs/integrate.md): the map of how the
+author's own server is wired, written so a coding agent can follow it in your repository. Claude Code users can copy the
+[`wire-into-my-server` skill](.claude/skills/wire-into-my-server/SKILL.md).
+
 ## Brand assets
 
 `brand/` has the Lombo Forge logo and banner and, under `brand/apps/`, every tool's icon and banner. The Lombo **L** is in
