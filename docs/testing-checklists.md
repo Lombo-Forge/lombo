@@ -15,6 +15,11 @@ tool's repository: what you ran, what you expected, what happened.
 - [LomboFarewell](#lombofarewell)
 - [LomboVisa](#lombovisa)
 - [LomboVault](#lombovault)
+- [LomboWrapped](#lombowrapped)
+- [LomboGenres](#lombogenres)
+- [LomboAudit](#lomboaudit)
+- [LomboIdle](#lomboidle)
+- [LomboSubs](#lombosubs)
 
 ## LomboShrink
 
@@ -103,3 +108,46 @@ Needs: a copy of real config folders (not the live ones), `age` and a key pair. 
 4. Restore one app's database from the backup into a scratch folder and open it with the real app. Pass: it starts and shows your data. SQLite files copied while an app writes can be inconsistent, so do this for the apps you care about most.
 5. Run `backup` with `KEEP` set low and `DRY_RUN=false`. Pass: only the old backups are removed, and the newest one still passes `drill`.
 6. Point the success ping at a real healthchecks, Discord or Slack address. Pass: a message arrives after `OK` and none after a failed drill.
+
+## LomboWrapped
+
+Needs: a Jellyfin server with the Playback Reporting plugin (its data age set to 24 months or more), an API key, a webhook.
+
+1. `lombo-wrapped doctor`. Pass: the plugin is found and its data age is reported.
+2. `lombo-wrapped plan --month YYYY-MM` for a month you watched in. Pass: the hours, people and top titles look right against Jellyfin's own Playback Reporting page.
+3. Set `DRY_RUN=false` and run on the 1st (or with `plan` output you trust). Pass: one post arrives in Discord (or your webhook) and the next run says it was already posted.
+4. After December: Pass: a second post for the whole year arrives.
+
+## LomboGenres
+
+Needs: a Jellyfin server with a real library, an API key, a TV app (Android TV, Apple TV, a smart TV).
+
+1. `lombo-genres doctor`, then `lombo-genres plan`. Pass: the genres and title counts look right and nothing changes.
+2. Set `MODE=on` and run. Pass: the collections appear in Jellyfin and in the TV app's Collections.
+3. Change one title's genre in Jellyfin and run again. Pass: it moves between collections.
+4. Set `MODE=remove` and run. Pass: only its own collections are gone; every title is still there.
+
+## LomboAudit
+
+Needs: Jellyfin, Sonarr and Radarr with a real library, API keys; the Playback Reporting plugin for the transcode section.
+
+1. `lombo-audit doctor`. Pass: every service answers.
+2. `lombo-audit plan`. Pass: each finding is real when you check it by hand (a missing episode is missing, a duplicate is two copies), and nothing obvious is missing.
+3. Stop Sonarr and run `plan`. Pass: only the Sonarr checks drop out, listed under errors.
+4. Set `DRY_RUN=false`. Pass: the weekly report arrives in your webhook, split into parts if long.
+
+## LomboIdle
+
+Needs: a Jellyfin server, an API key, a test account you can leave unused.
+
+1. `lombo-idle doctor`, then `lombo-idle plan`. Pass: the accounts listed really have not been used, and no admin is listed.
+2. Set `DRY_RUN=false` (report mode). Pass: one alert lists them; the next run does not repeat it.
+3. With `MODE=disable` and `WARN_DAYS` set, on the test account only (snooze or ignore the rest). Pass: a warning first, the disable after `WARN_DAYS`, and the account can no longer sign in.
+
+## LomboSubs
+
+Needs: Bazarr with Sonarr, Radarr and at least one subtitle provider; its API key.
+
+1. `lombo-subs doctor`, then `lombo-subs plan`. Pass: the titles match Bazarr's Wanted page.
+2. Set `DRY_RUN=false` and wait out `MIN_DAYS`. Pass: Bazarr's System > Tasks show the searches, and some subtitles arrive.
+3. Run again at once. Pass: no title is searched twice inside the cooldown.
