@@ -8,5 +8,6 @@ work with.
 
 ## Credits
 
-- Cinzel (`brand/fonts/Cinzel.ttf`, used for the logos and banners): SIL Open Font License 1.1,
-  <https://openfontlicense.org>.
+- Cinzel by The Cinzel Project Authors (`brand/fonts/Cinzel.ttf`, used for the logos and banners, and served by the
+  site from `site/assets/fonts/Cinzel.ttf`): SIL Open Font License 1.1, <https://openfontlicense.org>. The licence
+  text is also inside the font file.
