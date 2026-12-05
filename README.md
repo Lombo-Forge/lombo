@@ -26,7 +26,7 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 
 ## The tools
 
-How far each one has been tested is in the table on the [organization page](https://github.com/Lombo-Forge).
+Each README has a quick start and its known limits; the [organization page](https://github.com/Lombo-Forge) shows them all at a glance.
 
 | Tool | What it does | Repository |
 |---|---|---|
