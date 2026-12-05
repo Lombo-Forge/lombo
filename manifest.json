@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.3.1.0",
+        "changelog": "Docs only: current Known limits and setup notes; no code change.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf/releases/download/v0.3.1/lomboshelf_0.3.1.0.zip",
+        "checksum": "2eea7b8788fa8fc7147e7816d36ef0cc",
+        "timestamp": "2026-12-05T07:27:13Z"
+      },
+      {
         "version": "0.3.0.0",
         "changelog": "Adds Report a problem: viewers flag a bad file and the admin's webhook gets it (off by default).",
         "targetAbi": "12.4.0.0",
