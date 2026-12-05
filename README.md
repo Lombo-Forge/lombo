@@ -26,7 +26,7 @@ None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin
 
 ## The tools
 
-How far each one has been tested is in the table on the [organisation page](https://github.com/Lombo-Forge).
+How far each one has been tested is in the table on the [organization page](https://github.com/Lombo-Forge).
 
 | Tool | What it does | Repository |
 |---|---|---|
@@ -83,5 +83,5 @@ serves `manifest.json`. How to change it and turn it on: [docs/site.md](docs/sit
 
 ## Contributing
 
-Issues and pull requests are welcome. The short rules are in the organisation's
+Issues and pull requests are welcome. The short rules are in the organization's
 [CONTRIBUTING](https://github.com/Lombo-Forge/.github/blob/main/CONTRIBUTING.md); `AGENTS.md` here is the map for an AI agent.
