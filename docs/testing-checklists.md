@@ -1,7 +1,7 @@
 # Testing checklists
 
-What has not been proven yet, and how to prove it on a real machine. Each tool's README has the full
-"what is not verified" list; this is the short version to work through. Dry run is the default everywhere, so
+A short way to check each tool on your own setup before you rely on it. Each tool's README has its full
+"Known limits" list; this is the version to work through. Dry run is the default everywhere, so
 start with `doctor` and `plan` and read the output before turning `DRY_RUN` off. Report results as an issue in the
 tool's repository: what you ran, what you expected, what happened.
 

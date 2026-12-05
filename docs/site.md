@@ -15,7 +15,7 @@ external requests. GitHub Pages publishes it, and it also serves the plugin repo
 
 - Edit `site/index.html` and `site/style.css`; open `site/index.html` in a browser to look at it.
 - Tool cards: the icon is a copy of `brand/apps/<tool>/icon.svg` in `site/assets/apps/`. The status badge text
-  comes from the tool's own README ("What is not verified"); update it when the README changes.
+  comes from the tool's own README ("Known limits"); update it when the README changes.
 - Keep it light and local: no analytics, cookies, web fonts from other sites or scripts. `tests/test_site.py` fails on
   an external image, stylesheet or script, a link to a host that is not on its short allow-list, a missing file or an image without `alt`.
 - The Cinzel font is `site/assets/fonts/Cinzel.ttf`, a copy of `brand/fonts/Cinzel.ttf` (SIL Open Font License).
